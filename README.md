@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="Prénom, développement web et design" width="100%">
+  </picture>
+</p>
 
-<!--
-**elysabeth-studiolys/elysabeth-studiolys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Je crée des interfaces simples et accessibles</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://monsite.fr">Site</a> ·
+  <a href="https://linkedin.com/in/monprofil">LinkedIn</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+
+- **[Projet A](https://github.com/monpseudo/projet-a)** : ce qu'il fait, en une phrase
+- **[Projet B](https://github.com/monpseudo/projet-b)** : ce qu'il fait, en une phrase
